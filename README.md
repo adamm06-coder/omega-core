@@ -255,6 +255,7 @@ bin/gsl fix examples
 
 ## Language Specification & Roadmap
 
+- [Use case](USE_CASE.md) — a reported gas-turbine prototyping workflow, and how to start from this repository
 - [GSL Compiler Notes](doc/gsl_lang_spec_current.md) — how the compiler parses, types and lowers GSL;
   the language itself is documented by `gsl skill`
 - [Future GSL Language Specification](doc/gsl_lang_spec_future.md) — target GSL v2 design
